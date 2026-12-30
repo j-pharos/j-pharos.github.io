@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhoneでZIPのファイル名が文字化けするときの直し方</title>
+<meta name="description" content="iPhoneで開いたZIPのファイル名が読めない記号になる原因と直し方。Windowsで作られたZIPの文字コードを、アプリで切り替えて正しく表示します。">
+<link rel="canonical" href="https://j-pharos.github.io/unzip-quest/ja/garbled-file-names-iphone/">
+<link rel="alternate" hreflang="en" href="https://j-pharos.github.io/unzip-quest/garbled-file-names-iphone/">
+<link rel="alternate" hreflang="ja" href="https://j-pharos.github.io/unzip-quest/ja/garbled-file-names-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://j-pharos.github.io/unzip-quest/garbled-file-names-iphone/">
+<meta name="apple-itunes-app" content="app-id=6848173285">
+<link rel="icon" href="/unzip-quest/img/icon.png">
+<meta property="og:title" content="iPhoneでZIPのファイル名が文字化けするときの直し方">
+<meta property="og:description" content="iPhoneで開いたZIPのファイル名が読めない記号になる原因と直し方。Windowsで作られたZIPの文字コードを、アプリで切り替えて正しく表示します。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://j-pharos.github.io/unzip-quest/ja/garbled-file-names-iphone/">
+<meta property="og:image" content="https://j-pharos.github.io/unzip-quest/img/icon.png">
+<meta property="og:site_name" content="Small Batch Apps">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhoneでZIPのファイル名が文字化けするとき", "description": "iPhoneで開いたZIPのファイル名が読めない記号になる原因と直し方。Windowsで作られたZIPの文字コードを、アプリで切り替えて正しく表示します。", "inLanguage": "ja", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "mainEntityOfPage": "https://j-pharos.github.io/unzip-quest/ja/garbled-file-names-iphone/", "author": {"@type": "Organization", "name": "Small Batch Apps", "url": "https://j-pharos.github.io/"}, "publisher": {"@type": "Organization", "name": "Small Batch Apps"}}</script>
+<style>
+:root{--bg:#fff;--fg:#1b1b2b;--mut:#55556a;--line:#d9d9e3;--acc:#0a5a8a;--btn:#1b1b2b;--btnfg:#fff;--soft:#eef7fc}
+@media (prefers-color-scheme:dark){:root{--bg:#14142b;--fg:#f4f1e8;--mut:#b9b7c9;--line:#3a3a58;--acc:#8fd3f4;--btn:#f4f1e8;--btnfg:#14142b;--soft:#1f2140}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP","Noto Sans",sans-serif}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 16px}
+header{display:flex;justify-content:space-between;gap:12px;padding-top:16px;font-size:.9rem}
+a{color:var(--acc)}
+h1{font-size:1.65rem;line-height:1.35;margin:28px 0 12px;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.4;margin:40px 0 8px}
+h3{font-size:1.05rem;margin:24px 0 4px}
+p,ul,ol,table{margin:0 0 16px}
+ul,ol{padding-left:1.4em}
+li{margin:4px 0}
+.app{display:flex;align-items:center;gap:16px;margin-top:28px}
+.app img{width:80px;height:80px;border-radius:18px;flex:none}
+.app h1{margin:0}
+.app small{display:block;font-size:1.05rem;font-weight:600;line-height:1.45}
+.btn{display:inline-block;background:var(--btn);color:var(--btnfg);text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px}
+.box{background:var(--soft);border-radius:12px;padding:16px;margin:28px 0}
+.box p:last-child{margin:0}
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;margin:0 0 16px}
+.shots img{width:220px;height:auto;border-radius:10px;border:1px solid var(--line);flex:none}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+.mut,footer{color:var(--mut);font-size:.9rem}
+footer{border-top:1px solid var(--line);margin-top:56px;padding-top:16px;padding-bottom:48px}
+</style>
+</head>
+<body>
+<header><span><a href="/">Small Batch Apps</a> › <a href="/unzip-quest/ja/">Unzip Quest</a></span><a href="/unzip-quest/garbled-file-names-iphone/" hreflang="en" lang="en">English</a></header>
+<main>
+<h1>iPhoneでZIPのファイル名が文字化けするときの直し方</h1>
+<p><b>ファイル名の文字コードを選び直せるアプリで開くと、正しい名前で取り出せます。</b>名前が読めないだけなら、ファイルの中身は壊れていないことがほとんどです。</p>
+<h2>文字化けする原因</h2>
+<p>ZIPの中には、ファイルの名前も入っています。日本語のWindowsで作られたZIPは、名前をShift_JISという古い文字コードで記録していることがあります。開くアプリが別の文字コードだと思って読むと、記号の並びになります。</p>
+<h2>Unzip Questで直す手順</h2>
+<ol>
+<li>ZIPの共有ボタンから<b>Unzip Quest</b>を選びます。</li>
+<li>文字コードは自動で見分けるので、多くの場合はそのまま正しい名前で表示されます。</li>
+<li>まだ読めないときは、<b>ファイル名の文字コード</b>を開いて、Shift_JISなどに切り替えます。</li>
+<li>名前が読めるようになったら、必要なファイルを取り出します。</li>
+</ol>
+<p>ここまで無料で使えます。すでに解凍したファイルの名前は直らないので、元のZIPから開き直してください。</p>
+<div class="shots"><img src="/unzip-quest/img/names-ja.webp" width="440" height="957" alt="日本語のファイル名が正しく表示されたUnzip Questの画面"></div>
+<div class="box"><p>Shift_JIS、GBK、EUC-KR、CP437、UTF-8を切り替えられます。ZIPだけでなく、LZHやRARの日本語名にも対応しています。</p><p><a class="btn" href="https://apps.apple.com/jp/app/id6848173285">App StoreでUnzip Questを見る</a></p></div>
+<h2>どの文字コードを選べばいい？</h2>
+<div class="wrap"><table>
+<tr><th>ZIPを作ったパソコン</th><th>選ぶもの</th></tr>
+<tr><td>日本語のWindows</td><td>Shift_JIS</td></tr>
+<tr><td>中国語（簡体字）のWindows</td><td>GBK</td></tr>
+<tr><td>韓国語のWindows</td><td>EUC-KR</td></tr>
+<tr><td>Mac、最近のアプリ</td><td>UTF-8</td></tr>
+</table></div>
+<h2>中のテキストが文字化けしているとき</h2>
+<p>ファイル名ではなく、テキストファイルの中身が読めないこともあります。Unzip Questでテキストを開き、<b>文字コード</b>から同じように切り替えてください。</p>
+<h2>ほかの困りごと</h2><ul><li><a href="/unzip-quest/ja/open-rar-7z-iphone/">iPhoneでRAR・7z・LZHを開く方法</a></li><li><a href="/unzip-quest/ja/password-protected-zip-iphone/">iPhoneでパスワード付きZIPを開く方法</a></li></ul>
+</main>
+<footer><p><a href="https://j-pharos.github.io/unzip-quest-privacy/support/ja.html">サポート</a> ・ <a href="https://j-pharos.github.io/unzip-quest-privacy/ja.html">プライバシーポリシー</a></p><p>© 2026 Small Batch Apps</p></footer>
+</body>
+</html>
